@@ -2435,14 +2435,14 @@ wheels = [
 
 [[package]]
 name = "requests-hardened"
-version = "1.2.1"
+version = "1.2.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "requests", marker = "platform_python_implementation != 'PyPy'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/d8/5f/903d91548f95f4690430d0af64507d53e7db2862f495bdcdcde5d1e59583/requests_hardened-1.2.1.tar.gz", hash = "sha256:e15fb10f622bc54e843b97f58c297c64dc9d96132dc2f1f1eb158d4e55ea8bcc", size = 7687, upload-time = "2026-04-27T14:43:46.563Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/f5/98/64cb67a037879f10e60b36f73e5ead4416d6d9b8907b0b683dfa30d6cbb4/requests_hardened-1.2.2.tar.gz", hash = "sha256:f9a479bf097a8debeade1643b4777669161ed98c8a4a12a4d19fa008bc6ae5ea", size = 7735, upload-time = "2026-04-28T12:30:49.668Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f9/c1/afdbcc0da96f9229e3f2e263f9fb9b9c2006bd03ae40a81b7b4d09f64c48/requests_hardened-1.2.1-py3-none-any.whl", hash = "sha256:9bc1566c22c5e2674232a80987e4907f2e482e7d2ddf2afc85973e57cec6b335", size = 9654, upload-time = "2026-04-27T14:43:45.062Z" },
+    { url = "https://files.pythonhosted.org/packages/f6/33/fdb3e06a4e5d588012d7f6107a8b7885e3f939592266d6f01fe2b53ca537/requests_hardened-1.2.2-py3-none-any.whl", hash = "sha256:0bf87b1c72fdb761b9643f8c91c059262bb825af55011fab55547397a401740c", size = 9726, upload-time = "2026-04-28T12:30:48.277Z" },
 ]
 
 [[package]]
@@ -2704,7 +2704,7 @@ requires-dist = [
     { name = "razorpay", specifier = "~=1.2" },
     { name = "redis", specifier = ">=5.0.1,<6" },
     { name = "requests", specifier = "~=2.32" },
-    { name = "requests-hardened", specifier = ">=1.2.1,<2.0.0" },
+    { name = "requests-hardened", specifier = ">=1.2.2,<2.0.0" },
     { name = "rx", specifier = ">=1.6.3,<2" },
     { name = "semantic-version", specifier = ">=2.10.0,<3" },
     { name = "sendgrid", specifier = ">=6.7.1,<7" },
